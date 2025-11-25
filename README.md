@@ -65,13 +65,14 @@ R²	0.213	Model explains 21% of downtime variation
 
 ------------
 ## Model Insights (Coefficients)
-Feature	Coefficient	Meaning
+
+**Feature	Coefficient	Meaning
 Temperature	–0.188	Higher temperature slightly reduces downtime
 Production Volume	–0.094	Higher production reduces downtime a bit
 Intercept	158.59	Baseline downtime when features = 0
 Plain Language Meaning
 •	Machines run more smoothly during higher production and warmer stable temperatures.
 •	Downtime likely occurs during low workload periods or cooler startup conditions.
-•	Small coefficient values suggest temperature and production have weak influence, and other factors should be included for stronger predictions.
+•	Small coefficient values suggest temperature and production have weak influence, and other factors should be included for stronger predictions.**
 ------------
 
